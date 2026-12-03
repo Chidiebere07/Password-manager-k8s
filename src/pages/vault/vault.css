@@ -1,0 +1,198 @@
+/* --------------------- Global Background & Animation --------------------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  /* background: linear-gradient(-45deg, #1e1b4b, #312e81, #4c1d95, #831843);
+  background-size: 400% 400%;
+  animation: vaultBG 15s ease infinite; */
+  color: var(--bg);
+}
+
+/* --------------------- Layout & Sidebar Responsive --------------------- */
+.vault-layout {
+  display: flex;
+  min-height: 100vh;
+  position: relative;
+}
+
+.vault-hamburger {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  z-index: 1001;
+  display: block;
+  cursor: pointer;
+}
+
+.vault-wrapper
+{
+  display: flex;
+  flex-direction: column;
+}
+
+.vault-header
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 70vw;
+}
+
+.vault-controls
+{
+  display: flex;
+  gap: 5px;
+  height: 3rem;
+  align-items: center;
+}
+
+.vault-controls > select
+{
+  height: 2rem;
+  width: 10rem;
+  color: var(--text);
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.vault-controls > select > option
+{
+  display: flex;
+  color: var(--text);
+  background-color: var(--card-bg);
+}
+
+.vault-controls > .jj
+{
+  height: 2rem;
+  color: var(--text);
+  background-color: var(--card-bg);
+  border: none;
+}
+
+.vault-container {
+  display: flex;
+  justify-content: space-between;
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--shadow);
+  border: 1px solid var(--border);
+  transition: background 0.3s, color 0.3s;
+  padding: 2rem;
+  margin-left: 6rem;
+  transition: margin-left 0.3s ease;
+  /* flex: 1; */
+  width: fit-content;
+}
+
+@media (min-width: 768px) {
+  .vault-hamburger {
+    display: none;
+  }
+}
+
+.vault-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  z-index: 8000;
+}
+
+
+/* @media (min-width: 768px) {
+  .vault-container {
+    margin-left: 260px;
+  }
+} */
+
+/* --------------------- Vault Content --------------------- */
+/* .vault-wrapper {
+  max-width: 1000px; 
+  margin: 0 auto;
+} */
+
+.vault-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.vault-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vault-title .icon {
+  color: #facc15;
+}
+
+/* --------------------- Vault Card --------------------- */
+.vault-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+}
+
+.vault-subtitle {
+  font-size: 1.8rem;
+  color: #f472b6;
+  margin-bottom: 1rem;
+}
+
+.vault-description {
+  font-size: 1rem;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+}
+
+/* --------------------- Vault Grid --------------------- */
+.vault-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .vault-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .vault-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.vault-item {
+  padding: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.vault-item h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.vault-item p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
