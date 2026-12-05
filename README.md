@@ -14,6 +14,10 @@ A full-stack password manager (React, Node.js, MongoDB) packaged with Docker and
 - Readiness probes on the frontend and backend.
 - Secrets created with kubectl and kept out of Git.
 
+## Screenshot
+
+![Password manager dashboard](docs/dashboard.png)
+
 ## Architecture
 
     Browser
